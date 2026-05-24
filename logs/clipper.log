@@ -1,0 +1,160 @@
+Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 98, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 66, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 25, in get_credentials
+    creds = flow.run_local_server(port=0)
+  File "/home/administrator/clipper/venv/lib/python3.14/site-packages/google_auth_oauthlib/flow.py", line 452, in run_local_server
+    webbrowser.get(browser).open(auth_url, new=1, autoraise=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/webbrowser.py", line 68, in get
+    raise Error("could not locate runnable browser")
+webbrowser.Error: could not locate runnable browser
+Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 98, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 66, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 25, in get_credentials
+    creds = flow.run_local_server(port=0)
+  File "/home/administrator/clipper/venv/lib/python3.14/site-packages/google_auth_oauthlib/flow.py", line 452, in run_local_server
+    webbrowser.get(browser).open(auth_url, new=1, autoraise=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/webbrowser.py", line 68, in get
+    raise Error("could not locate runnable browser")
+webbrowser.Error: could not locate runnable browser
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=TIYJkHIUY3tBPcDFUupWOuGaJQKRQo&code_challenge=7J7Z_KylETuJcfpnmhizT176WXXhW1U1j7jkEO_dAQc&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=HpF4WEmA6COsLb6IQWy8om9PPyTaln&code_challenge=q8knsrfnTHDFx2tuZaXpDzkkaj1c9EAPScPoESsLCCw&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=P8RySjGYZZiepl3tmpekQbGpDrvZE3&code_challenge=vMcpcHR-l7jFj9_EijzipQigBNOe0DJz8GRVfcRpOfE&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=JZAboSS1s6fi8ugcsqARTcH0HwjCj4&code_challenge=n_f2JZtuOsJScNzHk_HYfEUC2QDPMnlV2K4KOwCu3dg&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=6VbpSqVc77uxbY3cP2iyWZQATUtaM1&code_challenge=qXL01Om3qov3kH0Q9U1uABe6egGRoMkC_9zhCxoJieY&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=59mkfaHPI1CYjgPjVkSwX5DACkW5oF&code_challenge=KSfD47pa8tzEmSaT7RpnlFdNxGy1BkF6LpoXDnQJrfw&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=Xpe9TmcVRb5wbxQU2MjSTRSt6WjvOG&code_challenge=n44vKGhmsGbSwUWGSl5qMPcoxPEF59A2dS35k3zpFS0&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+
+--- LOGIN GOOGLE ---
+Buka URL ini di browser laptop/HP kamu:
+https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=248368155076-f6l49j9i0ks14jsm9r9oct3c0ft6pqjm.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload+https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=9Godyp9UpI8UzRivGCUykrt2ONlq5u&code_challenge=HWvhnoiqqZiWazEsxU8v0i6P6R2e1rbJ8mSG4VXP3XI&code_challenge_method=S256&prompt=consent&access_type=offline
+
+Setelah login, paste kode yang muncul di sini: Traceback (most recent call last):
+  File "/home/administrator/clipper/main.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/administrator/clipper/main.py", line 75, in main
+    creds = get_credentials()
+  File "/home/administrator/clipper/main.py", line 31, in get_credentials
+    code = input("\nSetelah login, paste kode yang muncul di sini: ")
+EOFError: EOF when reading a line
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00', 'end_time': '0:05', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/A93-7HemMas'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}
+Total baris terbaca: 1
+Baris pertama: {'youtube_url': 'https://youtu.be/TeJoKrc1zwo?si=atvTuRFpJ_BqYh01', 'start_time': '0:00:01\u202f', 'end_time': '0:05:00\u202f', 'title': 'Test Clip Youtube', 'description': 'Test Clip Youtube', 'tags': 'test, clip, youtube', 'status': 'done - https://youtu.be/z0Rgj55YHBo'}

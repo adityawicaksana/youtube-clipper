@@ -1,0 +1,13 @@
+# Credentials & tokens - JANGAN pernah di-commit!
+credentials.json
+token.json
+
+# File temporary
+downloads/
+output/
+logs/
+
+# Python
+venv/
+__pycache__/
+*.pyc
